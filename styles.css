@@ -1,0 +1,84 @@
+ 
+/*importing the google font */ 
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+ 
+/*Creating the base of my website*/ 
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+header{
+    padding: 5%; 
+}
+
+nav {
+    background-color: gray;
+    width: 100%;
+}
+
+
+
+nav ul { list-style-type: none; 
+  padding-left:1%; 
+  background-color: #0e0f0f;  
+ border-bottom: 2px solid rgb(59, 58, 58);} 
+
+
+nav li a { 
+  display: flex;   
+  color: #fff; 
+  text-decoration: none;   
+  padding: 10px 0 10px 0px;
+  border-bottom: 2px solid rgb(95, 93, 93);
+} 
+
+
+
+nav li:last-child {   
+  border-bottom: none; } 
+
+  
+nav a:hover {  color: #404242; } 
+
+
+
+footer{
+    background-color: rgb(44, 97, 177);
+    text-align: center;
+}
+
+main{
+    background-color: rgb(9, 180, 152);
+    text-align: center;
+ 
+}
+
+
+
+
+ 
+/*using media queries to ajust content only to the applicable elements*/
+
+
+@media screen and (min-width: 600px){
+
+    nav ul{
+        display: flex;
+        justify-content:space-evenly;
+    }
+
+
+
+    main{
+        display: flex;
+    }
+
+
+
+
+
+
+}
